@@ -29,6 +29,16 @@ I build practical software and AI-powered applications, mainly with Python, Fast
 A conversational assistant for document question answering, with semantic search and chat memory. *In development.*
 `Python` `FastAPI` `React` `RAG` `FAISS` `MongoDB`
 
+```mermaid
+flowchart LR
+    U[User] --> R[React UI] --> A[FastAPI]
+    D[Documents] --> E[Embeddings] --> F[(FAISS)]
+    A --> F
+    F -->|relevant context| L[LLM]
+    A --> M[(MongoDB: chat history)]
+    L -->|answer| R
+```
+
 ### [Grid07](https://github.com/ashutoshsahuuu09/Grid07): AI Query Routing
 Routes user requests between specialized LLM workflows using semantic similarity, with fallback handling.
 `Python` `FastAPI` `LangGraph` `Embeddings`
@@ -62,9 +72,15 @@ Binary classification covering preprocessing, exploratory analysis, feature engi
 - Python for Data Science, IBM Cognitive Class
 - AI Workshop, Superhuman AI Academy
 
-## GitHub Activity
+## GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ashutoshsahuuu09&show_icons=true&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashutoshsahuuu09&layout=compact&hide_border=true" alt="Top languages" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ashutoshsahuuu09&theme=default" alt="Contributions over the past year" />
+</p>
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ashutoshsahuuu09&theme=default" alt="GitHub stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ashutoshsahuuu09&theme=default" alt="Languages by commit" />
+</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ashutoshsahuuu09&theme=github-light&hide_border=true&area=true" alt="Contribution activity graph" />
 </p>
